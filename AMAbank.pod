@@ -1,0 +1,30 @@
+<!DOCTYPE HTML>
+
+<head>
+<style> 
+body {
+font-size: 18px;
+font-weight: bold;
+</style>
+
+</head>
+
+<body>
+<h1>Welcome to our webpage</h1>
+<p><h2>aboat us</h2><br>
+Our bank begun in school and we didn't have got much money. After we will need money and we begun getting money from classmates so we get name AMAbank
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGd01ct8DmVPqhV1t-D0J7kDPfF9TdUvX1Uw&usqp=CAU"
+
+
+
+</body>
+
+
+
+
+
+
+
+</body>
